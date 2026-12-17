@@ -12,6 +12,10 @@
     \li \l {Qt SCXML Overview}{Overview}
     \li \l {Instantiating State Machines}
     \li \l {SCXML Compliance}
+    \li \l {Using the Qt SCXML Compiler (qscxmlc)}
+        \list
+        \li \l {qt_add_statecharts}
+        \endlist
     \li \l {Changes to Qt SCXML}{Upgrading from Qt 5}
     \endlist
 

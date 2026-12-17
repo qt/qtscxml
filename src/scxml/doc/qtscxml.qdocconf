@@ -27,7 +27,7 @@ qhp.QtScxml.subprojects = manual examples classes qmltypes
 
 qhp.QtScxml.subprojects.classes.title      = C++ Classes
 qhp.QtScxml.subprojects.classes.indexTitle = Qt SCXML C++ Classes
-qhp.QtScxml.subprojects.classes.selectors  = class headerfile
+qhp.QtScxml.subprojects.classes.selectors  = class headerfile namespace
 qhp.QtScxml.subprojects.classes.sortPages  = true
 
 qhp.QtScxml.subprojects.qmltypes.title      = QML Types
